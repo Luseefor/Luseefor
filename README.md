@@ -63,11 +63,11 @@ In Vinculum, TypeScript validates expressions and Rust/WASM evaluates bounded nu
 <summary>Recent merged work and releases</summary>
 
 <!-- recent-work:start -->
-- <a href="https://github.com/arpan404/ace/pull/2853">iPhone: hide a failed turn while someone waits on you, and add Retry and its fix</a><br />
-  <sub>2026-11-28 · arpan404/ace #2853</sub>
+- <a href="https://github.com/arpan404/ace/pull/2401">Commit a reviewer&#x27;s suggestions from the iPhone, one by one or as a batch</a><br />
+  <sub>2026-11-29 · arpan404/ace #2401</sub>
 
-- <a href="https://github.com/arpan404/ace/pull/2851">iPhone: show a delegated child&#x27;s request in the parent, and Stop only on a current copy</a><br />
-  <sub>2026-11-28 · arpan404/ace #2851</sub>
+- <a href="https://github.com/arpan404/ace/pull/2765">iOS: the relay connection never visibly drops for a quick reconnect</a><br />
+  <sub>2026-11-29 · arpan404/ace #2765</sub>
 
 - <a href="https://github.com/Luseefor/LumaWall/pull/126">Recover imports when the media service stops answering</a><br />
   <sub>2026-11-27 · Luseefor/LumaWall #126</sub>
