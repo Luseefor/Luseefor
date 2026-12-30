@@ -63,17 +63,17 @@ In Vinculum, TypeScript validates expressions and Rust/WASM evaluates bounded nu
 <summary>Recent merged work and releases</summary>
 
 <!-- recent-work:start -->
+- <a href="https://github.com/sandhyabhattrai/Bookstore/pull/3">Harden payments, orders and deployment defaults, and add CI</a><br />
+  <sub>2026-12-30 · sandhyabhattrai/Bookstore #3</sub>
+
+- <a href="https://github.com/sandhyabhattrai/Bookstore/pull/2">Mark eSewa orders paid only after eSewa confirms them</a><br />
+  <sub>2026-12-30 · sandhyabhattrai/Bookstore #2</sub>
+
 - <a href="https://github.com/Luseefor/LumaWall/pull/126">Recover imports when the media service stops answering</a><br />
   <sub>2026-11-27 · Luseefor/LumaWall #126</sub>
 
 - <a href="https://github.com/Luseefor/LumaWall/pull/130">Bump codeql-action to 4.39.4 in one step and group its updates</a><br />
   <sub>2026-11-27 · Luseefor/LumaWall #130</sub>
-
-- <a href="https://github.com/acehq-dev/markit/pull/1">Build Rust Markdown renderer for native iOS, Android, and WebAssembly</a><br />
-  <sub>2026-10-27 · acehq-dev/markit #1</sub>
-
-- <a href="https://github.com/Luseefor/alove/pull/77">Rebuild the front page and rebalance Weftly color profiles</a><br />
-  <sub>2026-10-26 · Luseefor/alove #77</sub>
 <!-- recent-work:end -->
 
 <sub>Updated daily from public GitHub activity.</sub>

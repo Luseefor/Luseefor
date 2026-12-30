@@ -31,7 +31,7 @@
     {
       "name": "faredelta",
       "title": "FareDelta",
-      "sha": "72b3504f666ddd97ab6ca070fa0feb250fb69e07",
+      "sha": "e217d78cb26809bb720d281f4beca0763af977b2",
       "source_lines": 8940,
       "readme_signals": {
         "purpose": true,
@@ -52,7 +52,7 @@
       "description": "Flexible-date flight search with fare history, saved routes, and price alerts, using cached fare observations.",
       "language": "TypeScript",
       "homepage": "https://faredelta.rijan.sh",
-      "pushed_at": "2026-12-29T13:41:16Z",
+      "pushed_at": "2026-12-30T12:56:48Z",
       "eligible": true
     },
     {
