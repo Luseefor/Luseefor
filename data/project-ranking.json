@@ -154,9 +154,9 @@
         "public_entrypoint": false,
         "stable_release": false,
         "release_url": "",
-        "recent_maintenance": true
+        "recent_maintenance": false
       },
-      "score": 50,
+      "score": 40,
       "description": "A local chess endgame research pilot with reproducible puzzle assignments, timed decisions, and exportable study records.",
       "language": "TypeScript",
       "homepage": "",
